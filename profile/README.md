@@ -1,4 +1,4 @@
-> 项目里存在大量可复用的代码，是一种低效。
+> 独属于我的演进式代码库。
 
 - [`clis`](https://github.com/iyowei/clis) — 双运行时零依赖 CLI（`fan` / `sweep` / `codd` / `wake` / `create-clis`）
 - [`homebrew-tap`](https://github.com/iyowei/homebrew-tap) — `brew install iyowei/tap/fan`
